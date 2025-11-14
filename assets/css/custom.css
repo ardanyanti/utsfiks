@@ -1,0 +1,47 @@
+/* Taruh CSS Custom Disini */
+/* Pastikan path gambar Anda benar. Asumsi gambar ada di assets/img/ */
+.bg-body-tertiary {
+    background-image: url('../img/yyyyy.jpg'); /* Ganti 'destinasi_collage.jpg' dengan nama file Anda */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center center;
+    background-color: transparent !important; /* Menonaktifkan warna background bawaan */
+}
+
+/* Tambahan: Agar teks di card 'Selamat Datang' tetap jelas */
+.app-content .card {
+    background-color: #ffffff; /* Warna putih solid */
+}
+.card-body{
+    background-color: rgb(183, 204, 228);
+
+}
+.card-header{
+    background-color: rgb(183, 204, 228);
+}
+.mb-0{
+    color: rgb(0, 0, 0);
+}
+.bg-body{
+
+    background-color: rgb(113,141, 174)(var(--bs-body-bg-rgb), var(--bs-bg-opacity)) !important;
+}
+.sidebar-brand{
+    background-color: rgb(113, 141, 174);
+}
+.sidebar-wrapper{
+    background-color: rgb(113, 141, 174);
+}
+.p{
+    color: black;
+}
+.table-striped{
+    background-color: azure;
+}
+
+.app-content-header h3 {
+    background: rgba(255, 255, 255, .8);
+    padding: 10px;
+    border-radius: 10px;
+}
